@@ -1,6 +1,7 @@
 import os
 
 import langchain
+from langchain_openai import ChatOpenAI
 from dotenv import load_dotenv
 from openai import OpenAI
 
