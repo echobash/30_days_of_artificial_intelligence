@@ -14,6 +14,5 @@ def main():
     print(f"Model: {model}")
 
 
-
 if __name__ == "__main__":
     main()
